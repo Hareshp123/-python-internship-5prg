@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Internship Program</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <div class="icon">🐍</div>
+
+            <h1>Hello {{ name }}!</h1>
+
+            <h2>{{ message }}</h2>
+
+            <p>Welcome to my Python Programming Journey.</p>
+
+            <div class="details">
+                <p><strong>Student:</strong> Haresh Padhiyar</p>
+                <p><strong>Course:</strong> BSc (CA & IT)</p>
+                <p><strong>Program:</strong> Internship - 1</p>
+            </div>
+
+            <div class="footer">
+                Made with Python & Flask
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
