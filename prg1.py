@@ -1,24 +1,19 @@
 
-from flask import Flask, render_template
+# Program 1: Welcome to Python Internship
 
-app = Flask(__name__)
+# Display welcome message
 
-@app.route("/")
-def home():
+print("================================")
+print("Hello Haresh")
+print("Welcome to my Internship Program-1")
+print("================================")
 
-    # print welcome to my internship program-1
+# Student information
 
-    print("Hello Haresh")
-    print("welcome to my internship program-1")
+name = "Haresh"
+message = "Welcome to my Internship Program-1"
 
-    name = "Haresh"
-    message = "Welcome to my Internship Program-1"
+print("Student Name:", name)
+print("Message:", message)
 
-    return render_template(
-        "index.html",
-        name=name,
-        message=message
-    )
-
-if __name__ == "__main__":
-    app.run(debug=True)
+print("================================")
